@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "2W2cwOhtrT9glCNb6fD987XoLjel4h9HBmReNCF0TCpiLPARO0izqp+UcMLH/+4/piLO+jUk7oVOjYKDwaeFkw==",
+  "dgSpecHash": "d/ILcdUReXseP5ssepkwnWq7Dpk9dTp7wQXLfYvDiVn5lsKmI7HPhSh7hyTBer9QGGdedoaRhTEpQR0Tc9M7zg==",
   "success": true,
-  "projectFilePath": "/Users/shapovaa/Documents/dev/Demos/DevOps/demoapp-repo/onepageapp.csproj",
+  "projectFilePath": "/Users/shapovaa/Documents/dev/Demos/demoapp-repo/onepageapp.csproj",
   "expectedPackageFiles": [
     "/Users/shapovaa/.nuget/packages/awssdk.core/3.7.107.9/awssdk.core.3.7.107.9.nupkg.sha512"
   ],

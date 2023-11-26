@@ -12,7 +12,7 @@ Resources:
         NetworkConfiguration:
           AwsvpcConfiguration:
             Subnets: ["subnet-00e4a8e01066d1325","subnet-091583fff36c3b066"]
-            SecurityGroups: ["sg-05868155a2aea89fb"]
+            SecurityGroups: ["sg-00155908eb0ba3341"]
             AssignPublicIp: "DISABLED"
 #        CapacityProviderStrategy:
 #          - Base: 1

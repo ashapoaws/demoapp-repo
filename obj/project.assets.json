@@ -56,11 +56,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/shapovaa/Documents/dev/Demos/DevOps/demoapp-repo/onepageapp.csproj",
+      "projectUniqueName": "/Users/shapovaa/Documents/dev/Demos/demoapp-repo/onepageapp.csproj",
       "projectName": "onepageapp",
-      "projectPath": "/Users/shapovaa/Documents/dev/Demos/DevOps/demoapp-repo/onepageapp.csproj",
+      "projectPath": "/Users/shapovaa/Documents/dev/Demos/demoapp-repo/onepageapp.csproj",
       "packagesPath": "/Users/shapovaa/.nuget/packages/",
-      "outputPath": "/Users/shapovaa/Documents/dev/Demos/DevOps/demoapp-repo/obj/",
+      "outputPath": "/Users/shapovaa/Documents/dev/Demos/demoapp-repo/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/shapovaa/.nuget/NuGet/NuGet.Config"
