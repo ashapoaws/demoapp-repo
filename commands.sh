@@ -42,3 +42,9 @@ aws ecs execute-command --cluster fg-cluster01 \
     --container onepageapp \
     --interactive \
     --command "/bin/sh"
+
+# Create a new branch 
+git checkout -b demo
+
+# Push code from new branch to remote
+git push origin demo 
