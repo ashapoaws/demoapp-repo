@@ -1,0 +1,15 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Demo web app";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Demo web app v1.0.0</h1>
+    <p>Learn about <a href="https://aws.amazon.com">Amazon Web Services</a>.</p>
+    <br />
+    <h3>Metadata</h3>
+    <p>Host ID: <b>@Model.InstanceId</b></p>
+    <p>Availability Zone: <b>@Model.AzName</b></p>
+    <p>Task ID: <b>@Model.TaskName</b></p>
+</div>

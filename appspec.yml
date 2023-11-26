@@ -1,0 +1,29 @@
+version: 0.0
+Resources:
+  - TargetService:
+      Type: AWS::ECS::Service
+      Properties:
+        TaskDefinition: <TASK_DEFINITION>
+        LoadBalancerInfo:
+          ContainerName: "demoapp"
+          ContainerPort: 80
+# Optional properties
+        PlatformVersion: "LATEST"
+        NetworkConfiguration:
+          AwsvpcConfiguration:
+            Subnets: ["subnet-00e4a8e01066d1325","subnet-091583fff36c3b066"]
+            SecurityGroups: ["sg-05868155a2aea89fb"]
+            AssignPublicIp: "DISABLED"
+#        CapacityProviderStrategy:
+#          - Base: 1
+#            CapacityProvider: "FARGATE_SPOT"
+#            Weight: 2
+#          - Base: 0
+#            CapacityProvider: "FARGATE"
+#            Weight: 1
+#Hooks:
+#  - BeforeInstall: "LambdaFunctionToValidateBeforeInstall"
+#  - AfterInstall: "LambdaFunctionToValidateAfterInstall"
+#  - AfterAllowTestTraffic: "LambdaFunctionToValidateAfterTestTrafficStarts"
+#  - BeforeAllowTraffic: "LambdaFunctionToValidateBeforeAllowingProductionTraffic"
+#  - AfterAllowTraffic: "LambdaFunctionToValidateAfterAllowingProductionTraffic"

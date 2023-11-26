@@ -1,0 +1,123 @@
+{
+    "services": [
+        {
+            "serviceArn": "arn:aws:ecs:eu-central-1:935931551601:service/fg-cluster01/onepageapp-svc",
+            "serviceName": "onepageapp-svc",
+            "clusterArn": "arn:aws:ecs:eu-central-1:935931551601:cluster/fg-cluster01",
+            "loadBalancers": [
+                {
+                    "targetGroupArn": "arn:aws:elasticloadbalancing:eu-central-1:935931551601:targetgroup/blue-tg/8ffa3d4d1045995c",
+                    "containerName": "onepageapp",
+                    "containerPort": 80
+                }
+            ],
+            "serviceRegistries": [],
+            "status": "ACTIVE",
+            "desiredCount": 4,
+            "runningCount": 4,
+            "pendingCount": 0,
+            "launchType": "FARGATE",
+            "platformVersion": "1.4.0",
+            "platformFamily": "Linux",
+            "taskDefinition": "arn:aws:ecs:eu-central-1:935931551601:task-definition/onepageapp-td:1",
+            "deploymentConfiguration": {
+                "maximumPercent": 200,
+                "minimumHealthyPercent": 100
+            },
+            "taskSets": [
+                {
+                    "id": "ecs-svc/4015304162703204512",
+                    "taskSetArn": "arn:aws:ecs:eu-central-1:935931551601:task-set/fg-cluster01/onepageapp-svc/ecs-svc/4015304162703204512",
+                    "serviceArn": "arn:aws:ecs:eu-central-1:935931551601:service/onepageapp-svc",
+                    "clusterArn": "arn:aws:ecs:eu-central-1:935931551601:cluster/fg-cluster01",
+                    "status": "PRIMARY",
+                    "taskDefinition": "arn:aws:ecs:eu-central-1:935931551601:task-definition/onepageapp-td:1",
+                    "computedDesiredCount": 4,
+                    "pendingCount": 0,
+                    "runningCount": 4,
+                    "createdAt": "2023-07-03T17:39:28.910000+02:00",
+                    "updatedAt": "2023-07-03T17:40:22.538000+02:00",
+                    "launchType": "FARGATE",
+                    "platformVersion": "1.4.0",
+                    "platformFamily": "Linux",
+                    "networkConfiguration": {
+                        "awsvpcConfiguration": {
+                            "subnets": [
+                                "subnet-00e4a8e01066d1325",
+                                "subnet-091583fff36c3b066"
+                            ],
+                            "securityGroups": [
+                                "sg-0eaa4800690a27369"
+                            ],
+                            "assignPublicIp": "DISABLED"
+                        }
+                    },
+                    "loadBalancers": [
+                        {
+                            "targetGroupArn": "arn:aws:elasticloadbalancing:eu-central-1:935931551601:targetgroup/blue-tg/8ffa3d4d1045995c",
+                            "containerName": "onepageapp",
+                            "containerPort": 80
+                        }
+                    ],
+                    "serviceRegistries": [],
+                    "scale": {
+                        "value": 100.0,
+                        "unit": "PERCENT"
+                    },
+                    "stabilityStatus": "STEADY_STATE",
+                    "stabilityStatusAt": "2023-07-03T17:40:22.538000+02:00",
+                    "tags": []
+                }
+            ],
+            "deployments": [],
+            "roleArn": "arn:aws:iam::935931551601:role/aws-service-role/ecs.amazonaws.com/AWSServiceRoleForECS",
+            "events": [
+                {
+                    "id": "cfadf483-bb62-40e1-85e7-705a197db04f",
+                    "createdAt": "2023-07-03T17:40:22.544000+02:00",
+                    "message": "(service onepageapp-svc) has reached a steady state."
+                },
+                {
+                    "id": "0d993f5f-0930-4971-9c9e-0139852b10c6",
+                    "createdAt": "2023-07-03T17:40:22.543000+02:00",
+                    "message": "(service onepageapp-svc, taskSet ecs-svc/4015304162703204512) updated state to STEADY_STATE."
+                },
+                {
+                    "id": "337b6022-3f7c-4d53-a292-2ec9bf6f5b68",
+                    "createdAt": "2023-07-03T17:40:02.454000+02:00",
+                    "message": "(service onepageapp-svc, taskSet ecs-svc/4015304162703204512) registered 4 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:935931551601:targetgroup/blue-tg/8ffa3d4d1045995c)"
+                },
+                {
+                    "id": "4b107469-9068-4c18-aee7-e8a427193942",
+                    "createdAt": "2023-07-03T17:39:33.386000+02:00",
+                    "message": "(service onepageapp-svc, taskSet ecs-svc/4015304162703204512) has started 4 tasks: (task e0995d70fc7446acb8857efe6bb7b446) (task d0f2c9557fba4442903fa0860d3b4180) (task f95bb555ea1b432c8c17ca51dca92f16) (task d953f2c99c3d4e71871e3800fe9f0f7d)."
+                }
+            ],
+            "createdAt": "2023-07-03T17:39:28.910000+02:00",
+            "placementConstraints": [],
+            "placementStrategy": [],
+            "networkConfiguration": {
+                "awsvpcConfiguration": {
+                    "subnets": [
+                        "subnet-00e4a8e01066d1325",
+                        "subnet-091583fff36c3b066"
+                    ],
+                    "securityGroups": [
+                        "sg-0eaa4800690a27369"
+                    ],
+                    "assignPublicIp": "DISABLED"
+                }
+            },
+            "healthCheckGracePeriodSeconds": 0,
+            "schedulingStrategy": "REPLICA",
+            "deploymentController": {
+                "type": "CODE_DEPLOY"
+            },
+            "createdBy": "arn:aws:iam::935931551601:user/sysadmin",
+            "enableECSManagedTags": false,
+            "propagateTags": "NONE",
+            "enableExecuteCommand": false
+        }
+    ],
+    "failures": []
+}

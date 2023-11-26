@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "onepageapp/1.0.0": {
+        "dependencies": {
+          "AWSSDK.Core": "3.7.107.9"
+        },
+        "runtime": {
+          "onepageapp.dll": {}
+        }
+      },
+      "AWSSDK.Core/3.7.107.9": {
+        "runtime": {
+          "lib/netcoreapp3.1/AWSSDK.Core.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.7.107.9"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "onepageapp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AWSSDK.Core/3.7.107.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qJUw1QDvlQ5hxeWcF4F7KcuAXeC/u+fUnfOHsdV9XtHbvBVIcAev7J60t6g8lVk7RbvHVsGQhvCMMFO8/mPAcg==",
+      "path": "awssdk.core/3.7.107.9",
+      "hashPath": "awssdk.core.3.7.107.9.nupkg.sha512"
+    }
+  }
+}
