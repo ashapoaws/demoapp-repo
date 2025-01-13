@@ -1,10 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "d/ILcdUReXseP5ssepkwnWq7Dpk9dTp7wQXLfYvDiVn5lsKmI7HPhSh7hyTBer9QGGdedoaRhTEpQR0Tc9M7zg==",
+  "dgSpecHash": "zy5gR3cKQCA=",
   "success": true,
-  "projectFilePath": "/Users/shapovaa/Documents/dev/Demos/demoapp-repo/onepageapp.csproj",
+  "projectFilePath": "/Users/shapovaa/dev/repos/demoapp-repo/onepageapp.csproj",
   "expectedPackageFiles": [
-    "/Users/shapovaa/.nuget/packages/awssdk.core/3.7.107.9/awssdk.core.3.7.107.9.nupkg.sha512"
+    "/Users/shapovaa/.nuget/packages/awssdk.core/3.7.107.9/awssdk.core.3.7.107.9.nupkg.sha512",
+    "/Users/shapovaa/.nuget/packages/microsoft.netcore.app.ref/6.0.36/microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "/Users/shapovaa/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.36/microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "/Users/shapovaa/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.36/microsoft.netcore.app.host.osx-arm64.6.0.36.nupkg.sha512"
   ],
   "logs": []
 }
