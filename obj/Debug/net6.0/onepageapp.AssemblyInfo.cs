@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("onepageapp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43099f0d4e7c2b2997b7432872f96fe1d971e57c")]
 [assembly: System.Reflection.AssemblyProductAttribute("onepageapp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("onepageapp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
