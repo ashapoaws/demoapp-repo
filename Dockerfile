@@ -1,10 +1,10 @@
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS base
-RUN apt-get update && apt-get upgrade
+RUN apt-get update -y && apt-get upgrade -y
 WORKDIR /app
 EXPOSE 80
 
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
-RUN apt-get update && apt-get upgrade
+RUN apt-get update -y && apt-get upgrade -y
 WORKDIR /src
 COPY ["onepageapp.csproj", "."]
 RUN dotnet restore "./onepageapp.csproj"
